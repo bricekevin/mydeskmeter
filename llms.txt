@@ -1,0 +1,89 @@
+# myDeskMeter
+
+> myDeskMeter is a family of small Wi-Fi desk displays, 3D-printed to order by Encinitas 3D in Encinitas, California: codeMeter (How much of your AI coding limits you have used, and when they reset); priceMeter (Live prices and candlestick charts for up to 25 stocks and crypto); sportsMeter (Your teams' record, next game and live score, up to six at once); socialMeter (Your live follower, viewer or sales count from 20 platforms, with what today added). Each runs on its own over Wi-Fi, with no app and no subscription, and updates itself. From $119 (store prices as of Dec 9, 2026); checkout at encinitas3d.com.
+
+Every spec on this site comes from the device firmware or the store listing; the full spec sheets, setup steps and FAQs are in llms-full.txt. Not claimed anywhere: battery run times, market index tickers, and Instagram, TikTok or X counts (socialMeter cannot read them).
+
+## Products
+
+- [codeMeter](https://mydeskmeter.com/codemeter/): codeMeter is a small Wi-Fi desk display that shows your Claude Code and OpenAI Codex usage limits live: weekly, 5-hour and monthly, two accounts on one screen. Free updates install themselves. From $119.
+- [priceMeter](https://mydeskmeter.com/price/): priceMeter is a small Wi-Fi desk display with live prices and candlestick charts for up to 25 stocks and crypto pairs, in any mix. No app, no account, no subscription. From $119.
+- [sportsMeter](https://mydeskmeter.com/sports/): sportsMeter is a small Wi-Fi desk display that follows up to six teams: record, standings, next game and the live score. Pro and college football, basketball, baseball, hockey and soccer. No app, no subscription. From $119.
+- [socialMeter](https://mydeskmeter.com/social/): socialMeter is a small Wi-Fi desk display that shows your live follower, subscriber, viewer or sales count from YouTube, Twitch, GitHub, Etsy and 16 more platforms. Updates install themselves. From $119.
+
+## codeMeter pages
+
+- [codeMeter by plan: Claude and ChatGPT Codex | codeMeter](https://mydeskmeter.com/codemeter/plans/): What codeMeter shows on Claude Pro, Max, Team and Enterprise, and on ChatGPT plans with Codex: which limits, how they reset, and how to set it up.
+- [codeMeter guides: setups, limits and comparisons | codeMeter](https://mydeskmeter.com/codemeter/guides/): Guides for codeMeter: two accounts, Claude + Codex, team rollouts, how Claude and Codex limits reset, honest comparisons, updates and troubleshooting.
+- [Claude Pro usage limit display for your desk | codeMeter](https://mydeskmeter.com/codemeter/claude-pro/): See your Claude Pro weekly limit on your desk: percent used, the reset day and time, a countdown and your pace. Updates every 60 seconds over Wi-Fi.
+- [Claude Max 5x and 20x usage display | codeMeter](https://mydeskmeter.com/codemeter/claude-max/): A desk display for Claude Max 5x and 20x: your weekly limit as a percent of your own tier, the reset time, a countdown and pace. Checks every minute.
+- [Claude Team usage display: monthly limit | codeMeter](https://mydeskmeter.com/codemeter/claude-team/): Claude Team reports a monthly limit. codeMeter shows the percent used, the reset date, a countdown and a month-end forecast, live on your desk.
+- [Claude Enterprise usage meter for your desk | codeMeter](https://mydeskmeter.com/codemeter/claude-enterprise/): Claude Enterprise accounts report monthly usage. codeMeter shows the percent used, reset date, countdown and a month-end forecast on a small desk screen.
+- [ChatGPT Plus Codex usage limit display | codeMeter](https://mydeskmeter.com/codemeter/chatgpt-plus-codex/): See your Codex 5-hour and weekly limits from ChatGPT Plus on your desk: budget left, reset times and pace. Sign in on the device, no computer needed.
+- [ChatGPT Pro Codex usage display | codeMeter](https://mydeskmeter.com/codemeter/chatgpt-pro-codex/): Codex usage on ChatGPT Pro, on your desk: the budget left, when it resets and your pace, in the same words as the Codex CLI. Sign in on the device.
+- [Codex for teams: ChatGPT Business and Enterprise | codeMeter](https://mydeskmeter.com/codemeter/codex-business/): Can codeMeter show Codex limits for ChatGPT Business or Enterprise? Not verified yet. What we know, what may happen, and what we suggest before buying.
+- [Two Claude accounts on one usage display | codeMeter](https://mydeskmeter.com/codemeter/two-claude-accounts/): Show two Claude accounts on one desk display, each with a name like Personal and Work, its own limits, reset times and pace. Free in firmware 0.5.0.
+- [Personal and work Claude plans on one screen | codeMeter](https://mydeskmeter.com/codemeter/personal-and-work-plans/): Keep a personal Claude Pro or Max plan and a work Team or Enterprise plan on one desk display: weekly next to monthly, each with its own reset and pace.
+- [Claude and Codex usage on one desk display | codeMeter](https://mydeskmeter.com/codemeter/claude-and-codex/): Claude and OpenAI Codex limits on one screen: orange for Claude, blue for Codex, each with reset times and pace. See which has room before your next task.
+- [AI usage displays for your team, with your logo | codeMeter](https://mydeskmeter.com/codemeter/team-desk-rollout/): Put a codeMeter on every developer's desk: custom start-up screen with your logo and colours, stands to match. Each person signs in to their own account.
+- [Set up codeMeter with Claude: setup-token and QR | codeMeter](https://mydeskmeter.com/codemeter/set-up-claude/): How to set up codeMeter for Claude: join its Wi-Fi, run claude setup-token once, paste the token or scan the pairing QR. About five minutes.
+- [Set up codeMeter with OpenAI Codex | codeMeter](https://mydeskmeter.com/codemeter/set-up-codex/): Set up codeMeter for OpenAI Codex from your phone: pick OpenAI Codex, join Wi-Fi, then sign in to ChatGPT with the code on the screen. No computer.
+- [Claude usage limit tracker for your desk | codeMeter](https://mydeskmeter.com/codemeter/claude-usage-limit-tracker/): Track your Claude usage limits without opening a tab: weekly, 5-hour or monthly, percent used, reset time and pace on a small Wi-Fi screen. Every minute.
+- [When does my Claude weekly limit reset? | codeMeter](https://mydeskmeter.com/codemeter/claude-weekly-limit-reset/): Your Claude weekly limit resets at a set time for your account. codeMeter shows that day and time in your time zone, a live countdown and your pace.
+- [Claude 5-hour limit: what changed and what shows | codeMeter](https://mydeskmeter.com/codemeter/claude-5-hour-limit/): Claude Pro and Max moved to a weekly limit only on October 30, 2026. What codeMeter showed before, what it shows now, and when the 5-hour line appears.
+- [How much of my Claude limit have I used? | codeMeter](https://mydeskmeter.com/codemeter/how-much-claude-limit-used/): Check how much of your Claude limit you have used and whether you are on pace. Try the pace check, then see it live on a desk display every minute.
+- [Codex usage limit: 5-hour and weekly, live | codeMeter](https://mydeskmeter.com/codemeter/codex-usage-limit/): Keep your OpenAI Codex usage limits in view: 5-hour and weekly budget left, reset times and pace, in the same words as the Codex CLI's /status.
+- [A rate limit meter for AI coding tools | codeMeter](https://mydeskmeter.com/codemeter/ai-coding-rate-limit-meter/): A desk meter for AI coding rate limits: Claude and OpenAI Codex, one or two accounts, with percent used, reset countdowns and pace. No app, no daemon.
+- [codeMeter vs checking the Claude usage page | codeMeter](https://mydeskmeter.com/codemeter/vs-usage-page/): Claude's usage page and Codex's /status are free and accurate. Here is what a dedicated desk display adds, what it does not, and when it is not worth it.
+- [codeMeter vs /usage and /status in the CLI | codeMeter](https://mydeskmeter.com/codemeter/vs-cli-status/): Claude Code's /usage and the Codex CLI's /status show your limits when you ask. codeMeter shows the same numbers all the time, with your terminal closed.
+- [codeMeter vs menu bar usage apps | codeMeter](https://mydeskmeter.com/codemeter/vs-menu-bar-apps/): Menu bar and tray apps can show AI usage on your computer. What a separate Wi-Fi desk display does differently, what it costs, and who it suits.
+- [A desk gift for developers using Claude or Codex | codeMeter](https://mydeskmeter.com/codemeter/gifts-for-developers/): A gift for developers who code with Claude or Codex: a small desk display of their AI usage limits. What to check first, colours, battery and setup.
+- [codeMeter firmware updates and release history | codeMeter](https://mydeskmeter.com/codemeter/updates/): Every codeMeter firmware release since May 2026: two Claude accounts, OpenAI Codex, weekly-only plans, Team monthly. Free, and installed over Wi-Fi.
+- [codeMeter privacy: where your sign-in lives | codeMeter](https://mydeskmeter.com/codemeter/privacy/): codeMeter stores your Claude token or ChatGPT sign-in on the device only. What it connects to, what we never see, and how to revoke and wipe it.
+- [codeMeter troubleshooting: login expired, Wi-Fi | codeMeter](https://mydeskmeter.com/codemeter/troubleshooting/): Fix common codeMeter messages: Claude login expired, Codex login expired, token rejected, sign-in code expired, Wi-Fi that will not join, and resets.
+
+## priceMeter pages
+
+- [S&P 500 stock price desk display | priceMeter](https://mydeskmeter.com/price/stocks/): Every S&P 500 stock on a small Wi-Fi desk display: live price and candlestick chart. Find your ticker and its setup code. Up to 25, from $119.
+- [ETF price desk display: SPY, QQQ, VOO | priceMeter](https://mydeskmeter.com/price/etfs/): SPY, QQQ, VOO and other popular ETFs on a small Wi-Fi desk display, with a live price and candlestick chart. Type Stock:SPY in setup.
+- [Crypto price desk display: BTC, ETH, SOL | priceMeter](https://mydeskmeter.com/price/crypto/): Bitcoin, Ethereum, Solana and 148 more Binance.US pairs live on a small Wi-Fi desk display. Find your coin and the exact pair to type.
+- 686 more priceMeter pages (one per ticker, team, city, platform or audience) are linked from the pages above and listed in https://mydeskmeter.com/sitemap.xml
+
+## sportsMeter pages
+
+- [Every team sportsMeter follows: 1,785 teams, 16 leagues](https://mydeskmeter.com/sports/teams/): Find your team among 1,785 in 16 leagues: NFL, NBA, MLB, NHL, MLS, WNBA, NWSL, college and European soccer, on a sportsMeter desk display.
+- 1831 more sportsMeter pages (one per ticker, team, city, platform or audience) are linked from the pages above and listed in https://mydeskmeter.com/sitemap.xml
+
+## socialMeter pages
+
+- [YouTube subscriber counter desk display | socialMeter](https://mydeskmeter.com/social/youtube-subscriber-counter/): YouTube subscribers, live on a small Wi-Fi desk display. Needs a free key you make once. From $119.
+- [YouTube Live viewer counter desk display | socialMeter](https://mydeskmeter.com/social/youtube-live-viewer-counter/): YouTube Live viewers right now, live on a small Wi-Fi desk display. Needs a free key you make once. From $119.
+- [Twitch viewer counter display desk display | socialMeter](https://mydeskmeter.com/social/twitch-viewer-counter/): Twitch viewers right now, live on a small Wi-Fi desk display. Needs a free key you make once. From $119.
+- [Kick viewer counter desk display | socialMeter](https://mydeskmeter.com/social/kick-viewer-counter/): Kick viewers right now, live on a small Wi-Fi desk display. Needs a free key you make once. From $119.
+- [Bluesky follower counter desk display | socialMeter](https://mydeskmeter.com/social/bluesky-follower-counter/): Bluesky followers, live on a small Wi-Fi desk display. Just your Bluesky handle, no key. From $119.
+- [Mastodon follower counter desk display | socialMeter](https://mydeskmeter.com/social/mastodon-follower-counter/): Mastodon followers, live on a small Wi-Fi desk display. Just your full handle, no key. From $119.
+- [Telegram channel member counter desk display | socialMeter](https://mydeskmeter.com/social/telegram-member-counter/): Telegram channel members, live on a small Wi-Fi desk display. Needs a free key you make once. From $119.
+- [Spotify follower counter desk display | socialMeter](https://mydeskmeter.com/social/spotify-follower-counter/): Spotify artist followers, live on a small Wi-Fi desk display. Needs a free key you make once. From $119.
+- [Last.fm scrobble counter desk display | socialMeter](https://mydeskmeter.com/social/lastfm-scrobble-counter/): Last.fm scrobbles, live on a small Wi-Fi desk display. Needs a free key you make once. From $119.
+- [GitHub follower counter desk display | socialMeter](https://mydeskmeter.com/social/github-follower-counter/): GitHub followers, live on a small Wi-Fi desk display. Just your GitHub username, no key. From $119.
+- [npm download counter desk display | socialMeter](https://mydeskmeter.com/social/npm-download-counter/): npm weekly downloads, live on a small Wi-Fi desk display. Just your package name, no key. From $119.
+- [Docker Hub pull counter desk display | socialMeter](https://mydeskmeter.com/social/docker-hub-pull-counter/): Docker Hub image pulls, live on a small Wi-Fi desk display. Just your repository, no key. From $119.
+- [Discord online member counter desk display | socialMeter](https://mydeskmeter.com/social/discord-online-member-counter/): Discord members online, live on a small Wi-Fi desk display. Just your server ID, no key. From $119.
+- [Discourse forum member counter desk display | socialMeter](https://mydeskmeter.com/social/discourse-member-counter/): Discourse forum members, live on a small Wi-Fi desk display. Just your forum address, no key. From $119.
+- [Steam player counter desk display | socialMeter](https://mydeskmeter.com/social/steam-player-counter/): Steam players right now, live on a small Wi-Fi desk display. Just your Steam app ID, no key. From $119.
+- [Roblox player counter desk display | socialMeter](https://mydeskmeter.com/social/roblox-player-counter/): Roblox players right now, live on a small Wi-Fi desk display. Just your universe ID, no key. From $119.
+- [Minecraft server player counter desk display | socialMeter](https://mydeskmeter.com/social/minecraft-server-player-counter/): Minecraft players online, live on a small Wi-Fi desk display. Just your server address, no key. From $119.
+- [Wikipedia page view counter desk display | socialMeter](https://mydeskmeter.com/social/wikipedia-page-view-counter/): Wikipedia page views, live on a small Wi-Fi desk display. Just your article, no key. From $119.
+- [Etsy sales counter desk display | socialMeter](https://mydeskmeter.com/social/etsy-sales-counter/): Etsy shop sales, live on a small Wi-Fi desk display. Needs a free key you make once. From $119.
+- [Shopify order counter desk display | socialMeter](https://mydeskmeter.com/social/shopify-order-counter/): Shopify orders, live on a small Wi-Fi desk display. Needs a free key you make once. From $119.
+- [Follower counter platforms: all 20 | socialMeter](https://mydeskmeter.com/social/platforms/): Every platform socialMeter counts: YouTube, Twitch, Kick, Bluesky, GitHub, npm, Steam, Roblox, Etsy, Shopify and 10 more: what each shows, what it needs.
+- [Instagram follower counter: what works | socialMeter](https://mydeskmeter.com/social/instagram-follower-counter/): socialMeter does not show Instagram followers. Here is why a Wi-Fi counter cannot read them on its own, and the 20 platforms it does count.
+- [TikTok follower counter: what works | socialMeter](https://mydeskmeter.com/social/tiktok-follower-counter/): socialMeter does not show TikTok followers. Here is why a Wi-Fi counter cannot read them directly, and the creator platforms it does count live.
+- [X (Twitter) follower counter: what works | socialMeter](https://mydeskmeter.com/social/x-follower-counter/): socialMeter does not show X (Twitter) followers: X has no free API. See why, and count Bluesky or Mastodon followers live with just a handle.
+- 7 more socialMeter pages (one per ticker, team, city, platform or audience) are linked from the pages above and listed in https://mydeskmeter.com/sitemap.xml
+
+## Optional
+
+- [Full product reference](https://mydeskmeter.com/llms-full.txt): every spec sheet, setup and FAQ as Markdown
+- [Sitemap](https://mydeskmeter.com/sitemap.xml): every page
+- [Store](https://encinitas3d.com/): checkout and shipping

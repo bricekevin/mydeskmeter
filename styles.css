@@ -208,6 +208,13 @@ legend span { font-weight: 400; color: var(--ink-2); }
 .steps p { color: var(--ink-2); }
 .note { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); color: var(--ink-2); }
 
+/* specs: plain table, answer engines quote it */
+.specs { width: 100%; border-collapse: collapse; font-size: 17px; }
+.specs th, .specs td { text-align: left; vertical-align: top; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.specs th { width: 34%; padding-right: 24px; font-weight: 600; }
+.specs td { color: var(--ink-2); }
+@media (max-width: 600px) { .specs th, .specs td { display: block; width: auto; padding: 0; border: 0; } .specs th { padding-top: 16px; } .specs td { padding: 4px 0 16px; border-bottom: 1px solid var(--line); } }
+
 /* faq */
 .faq details { border-bottom: 1px solid var(--line); }
 .faq summary { list-style: none; cursor: pointer; padding: 24px 40px 24px 0; font-weight: 600; font-size: 19px; position: relative; }

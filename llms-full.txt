@@ -1,0 +1,295 @@
+# myDeskMeter: full product reference
+
+> myDeskMeter is a family of small Wi-Fi desk displays, 3D-printed to order by Encinitas 3D in Encinitas, California: codeMeter (How much of your AI coding limits you have used, and when they reset); priceMeter (Live prices and candlestick charts for up to 25 stocks and crypto); sportsMeter (Your teams' record, next game and live score, up to six at once); socialMeter (Your live follower, viewer or sales count from 20 platforms, with what today added). Each runs on its own over Wi-Fi, with no app and no subscription, and updates itself. From $119 (store prices as of Dec 9, 2026); checkout at encinitas3d.com.
+
+Generated 2026-12-09 from the site's own content and NOTES files (https://mydeskmeter.com/llms.txt is the short map).
+
+**Which one should I get?**
+Pick the number you check most: AI coding limits (codeMeter), stock and crypto prices (priceMeter), live scores (sportsMeter) or follower counts (socialMeter).
+
+**Is it the same hardware?**
+Yes. Every meter is the same small Wi-Fi display on a 3D-printed stand. The software is what makes each one a meter.
+
+**Is there a subscription?**
+No. Each meter updates itself over Wi-Fi for free.
+
+**What Wi-Fi do I need?**
+2.4 GHz Wi-Fi with a password (WPA2). Most home and office networks have it.
+
+**Battery or plug-in?**
+Every meter comes as USB-C plug-in, and most colours also come with a built-in battery.
+
+## codeMeter
+
+codeMeter is a small Wi-Fi desk display that shows your Claude Code and OpenAI Codex usage limits live: weekly, 5-hour and monthly, two accounts on one screen. Free updates install themselves. From $119.
+
+- Page: https://mydeskmeter.com/codemeter/
+- Buy: https://encinitas3d.com/product/codex-usage-meter-desk-display/
+
+### Specs
+
+| Spec | Value |
+|---|---|
+| Shows | 5-hour, weekly or monthly usage limits for Claude Code and OpenAI Codex, with the reset time |
+| Screen | 2-inch 320 by 240 colour screen |
+| Hardware | ESP32, three buttons |
+| Power options | USB-C, Standard Battery or All Day Battery |
+| Accounts | One or two accounts on one screen: Claude Code, OpenAI Codex, Claude + Codex, or 2 Claude accounts |
+| Update interval | Every 60 seconds |
+| Wi-Fi | 2.4 GHz Wi-Fi with a WPA2 password |
+| Setup | Join its Wi-Fi from your phone and the setup page opens |
+| Needs | A paid Claude or ChatGPT plan for each account |
+| Software updates | Free, over Wi-Fi; rolls back if a new version fails to start |
+| App or subscription | None |
+| Price | USB-C $119-$129; Standard Battery $119-$129; All Day Battery $149-$159 (store prices as of Dec 9, 2026) |
+
+### What it shows
+
+- **Claude Code**: One account, one big number. Weekly usage, when it resets, and your pace. On a Team or Enterprise plan it shows the month instead, with a forecast.
+- **OpenAI Codex**: OpenAI Codex, in blue. Sign in with the code shown on the screen. It shows the budget you have left, like the Codex CLI.
+- **Claude + Codex**: Claude and Codex on one screen. Orange for Claude, blue for Codex. See which one has room before you start the next task.
+- **2 Claude accounts**: Personal and Work, side by side. Two Claude accounts, each with a name you choose. Each shows only the limits its plan has.
+
+### Setup
+
+1. Plug it in: Join its Wi-Fi from your phone. The setup page opens.
+2. Pick a setup: Claude Code, OpenAI Codex, Claude + Codex, or 2 Claude accounts. Then your home Wi-Fi.
+3. Sign in once: Claude: paste a token from claude setup-token. Codex: enter the code on screen.
+
+Your sign-in stays on the device. No account with us, no app, nothing left running on your computer.
+
+### FAQ
+
+**Does it work with Claude Pro and Max?**
+Yes. Since October 30, 2026 Claude Pro and Max have a weekly limit only, so codeMeter shows one large weekly card with the reset time and your pace. If your plan has a 5-hour limit, that line appears too.
+
+**Does it work with Claude Team and Enterprise?**
+Yes. Team and Enterprise accounts report monthly usage, so codeMeter shows the monthly percent, when it resets, and where you are heading by the end of the period.
+
+**Does it work with OpenAI Codex?**
+Yes. Choose OpenAI Codex at setup and sign in with the code shown on the screen. You need a ChatGPT plan that includes Codex, such as Plus or Pro.
+
+**Can it show two accounts?**
+Yes. Choose 2 Claude accounts, or Claude + Codex for one of each. Name each one, up to 10 characters.
+
+**Do I need to keep my computer on?**
+No. You need a computer once per Claude account to run claude setup-token. After that codeMeter runs on its own over Wi-Fi.
+
+**Is there a subscription?**
+No. Updates are free and install themselves over Wi-Fi. If an update ever fails to start, it rolls back to the previous version.
+
+**Will it use up my limits?**
+Each Claude check is one tiny request, a negligible slice of your allowance. Codex checks use none.
+
+**What do I need?**
+A paid plan for each account (Claude Pro, Max, Team or Enterprise; or a ChatGPT plan with Codex) and 2.4 GHz Wi-Fi with a WPA2 password.
+
+**What are the specs?**
+2-inch 320 by 240 colour screen, ESP32, 2.4 GHz Wi-Fi, three buttons, USB-C power or a built-in battery. It checks every 60 seconds.
+
+## priceMeter
+
+priceMeter is a small Wi-Fi desk display with live prices and candlestick charts for up to 25 stocks and crypto pairs, in any mix. No app, no account, no subscription. From $119.
+
+- Page: https://mydeskmeter.com/price/
+- Buy: https://encinitas3d.com/product/crypto-price-display/
+
+### Specs
+
+| Spec | Value |
+|---|---|
+| Shows | The live price and a 24-candle chart, for up to 25 stocks, ETFs and crypto pairs |
+| Screen | 2-inch 320 by 240 colour screen |
+| Hardware | ESP32, three buttons |
+| Power options | USB-C, Standard Battery or All Day Battery |
+| Update interval | Crypto streams live from Binance.US; stocks every 15 seconds; the full chart every 30 seconds |
+| Candle sizes | Nine, from 1 minute to 1 month |
+| Wi-Fi | 2.4 GHz Wi-Fi |
+| Setup | Join the SETUP PRICE TICKER Wi-Fi from your phone and the setup page opens |
+| Software updates | Free, over Wi-Fi; goes back to the previous version if one fails to start |
+| App, account or API key | None |
+| Price | USB-C $119-$129; Standard Battery $119-$129; All Day Battery $149-$159 (store prices as of Dec 9, 2026) |
+
+### What it shows
+
+- **Crypto**: Crypto, live. Prices stream straight from Binance.US, so the last candle grows as trades happen. Any pair it lists, like BTCUSDT.
+- **Stocks**: US stocks and ETFs. Type the ticker after Stock:, like Stock:aapl. The price refreshes every 15 seconds while the market is open.
+- **Up to 25**: Up to 25, in any mix. Each gets a short name of up to 8 letters. Press left for the next one, or left and right together to cycle on its own.
+- **Chart range**: From 1 minute to 1 month. Press the right button, then left or right: 1m, 3m, 5m, 15m, 1h, 4h, 1d, 1w or 1M candles. It remembers your pick.
+
+### Setup
+
+1. Plug it in: Join the SETUP PRICE TICKER Wi-Fi from your phone. The setup page opens.
+2. Add your tickers: Pick your home Wi-Fi, then up to 25 tickers: crypto as a pair like BTCUSDT, stocks as Stock:tsla. Give each a short name.
+3. Watch it go: It joins your Wi-Fi and draws the first chart. Press the left button for the next one.
+
+No account, no app and no API key. Your settings stay on the device.
+
+### FAQ
+
+**What can it track?**
+Up to 25 in any mix: crypto pairs listed on Binance.US, like BTCUSDT, and US stocks and ETFs, like AAPL or SPY. Our search tool checks a ticker before you add it.
+
+**Which crypto pairs work?**
+Any pair Binance.US lists, typed as one word: BTCUSDT, ETHUSDT, DOGEUSDT and hundreds more. The checker above searches the live list.
+
+**How often does it update?**
+Crypto updates live from Binance.US. Stock prices come from Yahoo Finance every 15 seconds, and the chart refreshes every 30 seconds.
+
+**What happens when the market is closed?**
+Stocks show the last price and chart until trading opens again. Crypto trades around the clock.
+
+**What does the line at the top mean?**
+It is how far the price moved across the whole chart, in price and percent, and how long that chart covers. On one-hour candles it reads :24h.
+
+**Do I need an account, API key or subscription?**
+No. It reads free public price feeds, so there is nothing to sign up for. Updates are free and install themselves over Wi-Fi; if one fails to start, it goes back to the previous version.
+
+**What do the buttons do?**
+Left shows the next ticker. Middle sets the brightness, four levels. Right changes the candle size, from 1 minute to 1 month.
+
+**How do I change my tickers?**
+Hold the middle button while it starts up. The setup page opens again for Wi-Fi and tickers.
+
+**Does it work outside the US?**
+Usually. The clock finds your time zone, and dates can show in English, German or Spanish. Crypto comes from Binance.US, which some countries and networks block, so try the test links on our setup page first.
+
+**Can it run on battery?**
+Yes. Choose a Standard or All Day Battery to move it around, or USB-C only for a desk. Hold the middle button to start a 45-minute sleep timer.
+
+**What are the specs?**
+2-inch 320 by 240 colour screen, ESP32, 2.4 GHz Wi-Fi, three buttons, USB-C power or a built-in battery.
+
+## sportsMeter
+
+sportsMeter is a small Wi-Fi desk display that follows up to six teams: record, standings, next game and the live score. Pro and college football, basketball, baseball, hockey and soccer. No app, no subscription. From $119.
+
+- Page: https://mydeskmeter.com/sports/
+- Buy: https://encinitas3d.com/product/live-sports-scoreboard-desk-display/
+
+### Specs
+
+| Spec | Value |
+|---|---|
+| Shows | Record, standings, next game and the live score |
+| Screen | 2-inch 320 by 240 colour screen |
+| Hardware | ESP32, three buttons |
+| Power options | USB-C, Standard Battery or All Day Battery |
+| Teams | Up to six, from 16 leagues: pro and college football, basketball, baseball, hockey and soccer |
+| Update interval | Every 20 seconds during a game |
+| Wi-Fi | 2.4 GHz Wi-Fi with a password; networks with a sign-in page do not work |
+| Setup | Scan the code on the screen to join its Wi-Fi and the setup page opens |
+| Software updates | Free, over Wi-Fi; checks every 6 hours |
+| App or subscription | None |
+| Price | USB-C $119-$129; Standard Battery $119-$129; All Day Battery $149-$159 (store prices as of Dec 9, 2026) |
+
+### What it shows
+
+- **One team**: One team, all season. Record, standing and the next game in your time zone. On game day the card lights up in your team's colours.
+- **Up to six**: Up to six teams, any mix. They take turns on the screen every 12 seconds. When one plays, its live game takes over until it ends.
+- **Live games**: The live score, with the details. Score, clock and period. Football adds down and distance; baseball adds the count, outs and runners.
+- **Stay on one**: Park it on one team. Double tap the left button and it stays on the team you pick, even when another one plays. Double tap again to rotate.
+
+### Setup
+
+1. Plug it in: Scan the code on the screen to join its Wi-Fi. The setup page opens.
+2. Pick your Wi-Fi: Choose your home network and enter the password. It needs 2.4 GHz.
+3. Add your teams: Choose a league, then a team. Add up to six, then Save.
+
+No app, no account, no subscription. To change teams later, hold the middle button for 2 seconds.
+
+### FAQ
+
+**Which sports and leagues does it cover?**
+Football, basketball, baseball, hockey and soccer: NFL, NBA, MLB, NHL, WNBA, MLS, NWSL, college football, men's and women's college basketball, the Premier League, Liga MX, LaLiga, Bundesliga, Serie A and Ligue 1. That is 1,785 teams; find yours.
+
+**How many teams can it follow?**
+Up to six, from any mix of sports. They take turns on the screen, and a live game takes over until it ends.
+
+**How fast do scores update?**
+During a game it checks every 20 seconds. Scores usually trail the live action by under a minute; streams are often further behind than that.
+
+**What does it show when there is no game?**
+The record, place in the standings and the next game in your time zone. Between seasons the game card reads "No game scheduled" until the next one is on the calendar.
+
+**Does it show my team's logo?**
+Yes. Once it is online it fetches your team's logo and uses the team's colours; until a logo arrives it shows the team's initials on a block of its colour. The screens on this page show real teams with sample season numbers.
+
+**Can I change teams later?**
+Yes. Hold the middle button for 2 seconds and open the address it shows on a phone on the same Wi-Fi. Your Wi-Fi stays set up.
+
+**Is there an app or a subscription?**
+No. Setup is a web page on your phone, and there is nothing to renew. Updates install themselves over Wi-Fi.
+
+**What Wi-Fi does it need?**
+2.4 GHz Wi-Fi with a password. Guest or office networks that make you sign in on a web page will not work.
+
+**What are the specs?**
+2-inch 320 by 240 colour screen, ESP32, 2.4 GHz Wi-Fi, three buttons, USB-C power or a built-in battery.
+
+## socialMeter
+
+socialMeter is a small Wi-Fi desk display that shows your live follower, subscriber, viewer or sales count from YouTube, Twitch, GitHub, Etsy and 16 more platforms. Updates install themselves. From $119.
+
+- Page: https://mydeskmeter.com/social/
+- Buy: https://encinitas3d.com/product/social-media-counter-wifi-desk-display/
+
+### Specs
+
+| Spec | Value |
+|---|---|
+| Shows | One account's live follower, subscriber, viewer or sales count, what today added and the next milestone |
+| Screen | 2-inch 320 by 240 colour screen |
+| Hardware | ESP32, three buttons |
+| Power options | USB-C, Standard Battery or All Day Battery |
+| Platforms | 20, including YouTube, Twitch, GitHub and Etsy; not Instagram, TikTok or X |
+| Update interval | Every 60 seconds; GitHub without a token every 2 minutes |
+| Wi-Fi | 2.4 GHz Wi-Fi with a WPA2 password |
+| Setup | Scan the code on its screen to join its Wi-Fi and fill in one page |
+| Software updates | Free, over Wi-Fi; rolls back if a new version fails to start |
+| App or subscription | None |
+| Price | USB-C $119-$129; Standard Battery $119-$129; All Day Battery $149-$159 (store prices as of Dec 9, 2026) |
+
+### What it shows
+
+- **Creators**: Followers, and what today added. Your count, today's gain, and how close the next milestone is.
+- **Streams and games**: Who is on right now. Live viewers, players or members online, refreshed every minute. A stream shows 0 while you are offline.
+- **Developers**: Your project, by the numbers. Followers, weekly downloads, image pulls or forum members, with the details underneath.
+- **Shops**: Every sale, on your desk. Your shop's sales or orders, read with your own key. The key stays on the device.
+
+### Setup
+
+1. Plug it in: Scan the code on its screen to join its Wi-Fi. The setup page opens.
+2. Fill in one page: Your home Wi-Fi, what to count, and your handle.
+3. Add a key if asked: 11 of the 20 platforms need only a name. The rest take a free key, and the guide shows how.
+
+Your handle and key stay on the device. No account with us, no app, nothing left running on your computer.
+
+### FAQ
+
+**Which platforms does it work with?**
+20: YouTube, YouTube Live, Twitch, Kick, Bluesky, Mastodon, Telegram, Spotify, Last.fm, GitHub, npm, Docker Hub, Discord, Discourse, Steam, Roblox, Minecraft servers, Wikipedia, Etsy and Shopify. Instagram, TikTok and X are not supported, because they do not let a device like this read the count. What it shows for each platform
+
+**How often does it update?**
+Every 60 seconds. GitHub without a token checks every 2 minutes to stay inside GitHub's limit. YouTube rounds subscriber counts itself, so that number moves in steps.
+
+**What do the circle and the dot at the top mean?**
+The small circle empties until the next check, so you can see when the number will move. The dot is green while the number is live, amber while it shows the last number it read, and red when something needs a look, like a handle it cannot find.
+
+**Do I need an API key or a login?**
+Usually not. 11 platforms need only a name, like a handle or a server address. YouTube, YouTube Live, Twitch, Kick, Spotify, Telegram, Last.fm, Etsy and Shopify need a free key you make once; it never asks for your password.
+
+**Does it read anything private?**
+No. It reads public counts. Etsy and Shopify are the exception: those are your own shop's numbers, read with your own key, which stays on the device.
+
+**Can it show more than one account?**
+One account at a time. To switch, hold the middle button for about seven seconds and pick again on your phone. Your Wi-Fi is kept.
+
+**What does "today" mean?**
+The gain since the day's first reading, in your time zone. Live viewer and player counts leave it out, because they rise and fall all day.
+
+**Is there a subscription?**
+No. Updates are free and install themselves over Wi-Fi. If an update ever fails to start, it rolls back to the previous version.
+
+**What do I need, and what are the specs?**
+2.4 GHz Wi-Fi with a WPA2 password. It has a 2-inch 320 by 240 colour screen, an ESP32, three buttons, and USB-C power or a built-in battery.
