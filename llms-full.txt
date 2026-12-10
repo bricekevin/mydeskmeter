@@ -2,7 +2,7 @@
 
 > myDeskMeter is a family of small Wi-Fi desk displays, 3D-printed to order by Encinitas 3D in Encinitas, California: codeMeter (How much of your AI coding limits you have used, and when they reset); priceMeter (Live prices and candlestick charts for up to 25 stocks and crypto); sportsMeter (Your teams' record, next game and live score, up to six at once); socialMeter (Your live follower, viewer or sales count from 20 platforms, with what today added). Each runs on its own over Wi-Fi, with no app and no subscription, and updates itself. From $119 (store prices as of Dec 9, 2026); checkout at encinitas3d.com.
 
-Generated 2026-12-09 from the site's own content and NOTES files (https://mydeskmeter.com/llms.txt is the short map).
+Generated 2026-12-10 from the site's own content and NOTES files (https://mydeskmeter.com/llms.txt is the short map).
 
 **Which one should I get?**
 Pick the number you check most: AI coding limits (codeMeter), stock and crypto prices (priceMeter), live scores (sportsMeter) or follower counts (socialMeter).

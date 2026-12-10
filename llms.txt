@@ -44,15 +44,17 @@ Every spec on this site comes from the device firmware or the store listing; the
 
 ## priceMeter pages
 
+- [Who priceMeter is for: traders, investors, offices](https://mydeskmeter.com/price/for/): priceMeter for day traders, crypto and long-term investors, trading desks, offices and gifts, and as a stock, crypto or watch-list ticker.
 - [S&P 500 stock price desk display | priceMeter](https://mydeskmeter.com/price/stocks/): Every S&P 500 stock on a small Wi-Fi desk display: live price and candlestick chart. Find your ticker and its setup code. Up to 25, from $119.
 - [ETF price desk display: SPY, QQQ, VOO | priceMeter](https://mydeskmeter.com/price/etfs/): SPY, QQQ, VOO and other popular ETFs on a small Wi-Fi desk display, with a live price and candlestick chart. Type Stock:SPY in setup.
 - [Crypto price desk display: BTC, ETH, SOL | priceMeter](https://mydeskmeter.com/price/crypto/): Bitcoin, Ethereum, Solana and 148 more Binance.US pairs live on a small Wi-Fi desk display. Find your coin and the exact pair to type.
-- 686 more priceMeter pages (one per ticker, team, city, platform or audience) are linked from the pages above and listed in https://mydeskmeter.com/sitemap.xml
+- 695 more priceMeter pages (one per ticker, team, city, platform or audience) are linked from the pages above and listed in https://mydeskmeter.com/sitemap.xml
 
 ## sportsMeter pages
 
+- [Who sportsMeter is for: fantasy, college, office fans](https://mydeskmeter.com/sports/for/): sportsMeter for fantasy players, college fans, families with two teams, office sports fans, and bars and man caves. Up to six teams.
 - [Every team sportsMeter follows: 1,785 teams, 16 leagues](https://mydeskmeter.com/sports/teams/): Find your team among 1,785 in 16 leagues: NFL, NBA, MLB, NHL, MLS, WNBA, NWSL, college and European soccer, on a sportsMeter desk display.
-- 1831 more sportsMeter pages (one per ticker, team, city, platform or audience) are linked from the pages above and listed in https://mydeskmeter.com/sitemap.xml
+- 1836 more sportsMeter pages (one per ticker, team, city, platform or audience) are linked from the pages above and listed in https://mydeskmeter.com/sitemap.xml
 
 ## socialMeter pages
 
@@ -80,7 +82,28 @@ Every spec on this site comes from the device firmware or the store listing; the
 - [Instagram follower counter: what works | socialMeter](https://mydeskmeter.com/social/instagram-follower-counter/): socialMeter does not show Instagram followers. Here is why a Wi-Fi counter cannot read them on its own, and the 20 platforms it does count.
 - [TikTok follower counter: what works | socialMeter](https://mydeskmeter.com/social/tiktok-follower-counter/): socialMeter does not show TikTok followers. Here is why a Wi-Fi counter cannot read them directly, and the creator platforms it does count live.
 - [X (Twitter) follower counter: what works | socialMeter](https://mydeskmeter.com/social/x-follower-counter/): socialMeter does not show X (Twitter) followers: X has no free API. See why, and count Bluesky or Mastodon followers live with just a handle.
-- 7 more socialMeter pages (one per ticker, team, city, platform or audience) are linked from the pages above and listed in https://mydeskmeter.com/sitemap.xml
+- 9 more socialMeter pages (one per ticker, team, city, platform or audience) are linked from the pages above and listed in https://mydeskmeter.com/sitemap.xml
+
+## Gift guides and comparisons
+
+- [Gifts for dad: a live desk display for his teams or stocks](https://mydeskmeter.com/gifts/for/dad/): Gift ideas for dad: a small Wi-Fi display for his desk or workbench with his teams' live scores, or his stocks. No app or subscription.
+- [Gifts for developers: Claude and Codex usage, GitHub counts](https://mydeskmeter.com/gifts/for/developer/): Desk gift ideas for developers: codeMeter shows Claude Code and Codex usage limits; socialMeter counts GitHub followers, npm downloads or Docker pulls.
+- [Gifts for traders: a live stock and crypto chart display](https://mydeskmeter.com/gifts/for/trader/): A gift for a trader: priceMeter shows live stock, ETF and crypto charts on their desk, candles from 1 minute to 1 month. $119 to $159.
+- [Gifts for sports fans: a live scoreboard for their desk](https://mydeskmeter.com/gifts/for/sports-fan/): A gift for a sports fan who has everything: a Wi-Fi desk scoreboard with their team's live score, record and next game. Any team. $119 to $159.
+- [Gifts for streamers: a live viewer counter | myDeskMeter](https://mydeskmeter.com/gifts/for/streamer/): A gift for a streamer: socialMeter shows Twitch, Kick or YouTube Live viewers right now beside their camera. Nothing runs on their PC.
+- [Gifts for skiers: a live lift map for their wall](https://mydeskmeter.com/gifts/for/skier/): A gift for a skier: a trail map of their mountain with a light at every lift, live all day over Wi-Fi. 24 mountains, from $199.
+- [Gifts for coworkers: an office-friendly desk display](https://mydeskmeter.com/gifts/for/coworker/): Gift ideas for a coworker, boss or client: a small Wi-Fi desk display for their team's scores, their stocks, or their AI coding limits.
+- [Gifts for teens: a counter for their channel or game](https://mydeskmeter.com/gifts/for/teen/): A gift for a teen who creates or games: socialMeter counts YouTube subscribers, Twitch viewers, Roblox or Minecraft players. Or their teams.
+- [Christmas gifts: live desk displays for every person](https://mydeskmeter.com/gifts/christmas/): Christmas gift ideas: small Wi-Fi desk displays for their teams, stocks, channel or AI usage. One-minute setup on Christmas morning.
+- [Father's Day gifts: a live display for his desk](https://mydeskmeter.com/gifts/fathers-day/): Father's Day gift ideas: a Wi-Fi desk display with his teams' live scores in the middle of baseball season, or his stocks. No subscription.
+- [Retirement gifts: a live desk display with no upkeep](https://mydeskmeter.com/gifts/retirement/): Retirement gift ideas: a small Wi-Fi display with their portfolio's ETFs and stocks in weekly candles, or their teams' live scores. Nothing to renew.
+- [Graduation gifts: a desk display for the new grad](https://mydeskmeter.com/gifts/graduation/): Graduation gift ideas: their school's live scores after they leave, live market charts for a finance grad, or AI usage limits for a new developer.
+- [Gift ideas: live desk displays by person and occasion](https://mydeskmeter.com/gifts/): Gift guide for myDeskMeter: which live desk display fits dad, a developer, trader, sports fan, streamer, teen, coworker or skier, and when.
+- [Desk display vs phone app: when a screen of its own wins](https://mydeskmeter.com/compare/desk-display-vs-phone-app/): A desk display or a phone app for scores, prices, follower counts or AI usage? What each does better, and which number earns its own screen.
+- [priceMeter vs an LED stock ticker: what to check](https://mydeskmeter.com/compare/vs-led-ticker/): Comparing a desk stock display with a scrolling LED ticker? What priceMeter shows, and the questions to ask of any LED ticker before you buy.
+- [Desk meter vs a smart display: one job or many](https://mydeskmeter.com/compare/vs-smart-display/): A myDeskMeter or a smart display for the kitchen or desk? A smart display does many things; a meter shows one live number, with no account.
+- [priceMeter vs sportsMeter vs socialMeter compared](https://mydeskmeter.com/compare/pricemeter-vs-sportsmeter-vs-socialmeter/): priceMeter, sportsMeter and socialMeter side by side: what each shows, how often it updates, setup and price. Same device, three jobs.
+- [Compare desk displays: vs apps, LED tickers, smart screens](https://mydeskmeter.com/compare/): Comparisons for the myDeskMeter family: a desk display vs a phone app, an LED ticker or a smart display, and the meters side by side.
 
 ## Optional
 
