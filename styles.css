@@ -62,7 +62,9 @@ h2 { font-size: clamp(34px, 4.6vw, 60px); }
 .nav { position: fixed; inset: 0 0 auto; z-index: 50; transition: background .3s, box-shadow .3s; }
 .nav.scrolled { background: rgba(244,242,238,.85); backdrop-filter: blur(16px) saturate(1.4); -webkit-backdrop-filter: blur(16px) saturate(1.4); box-shadow: 0 1px 0 var(--line); }
 .nav-in { display: flex; align-items: center; gap: 32px; height: 60px; }
-.brand { font-weight: 700; font-size: 20px; letter-spacing: -.03em; text-decoration: none; }
+.brand { font-weight: 700; font-size: 20px; letter-spacing: -.03em; text-decoration: none; display: inline-flex; align-items: center; gap: 9px; }
+.brand-mark { width: 30px; height: 30px; flex: 0 0 auto; }
+.brand-my { font-weight: 400; }
 .nav-links { display: flex; gap: 28px; margin-left: auto; font-size: 15px; }
 .nav-links a { text-decoration: none; color: var(--ink-2); }
 .nav-links a:hover { color: var(--ink); }
