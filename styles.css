@@ -313,6 +313,7 @@ legend span { font-weight: 400; color: var(--ink-2); }
 /* product cards */
 .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
 .cards-3 { grid-template-columns: repeat(3, 1fr); }
+.sec-404 { padding: 56px 0 90px; }
 .card { display: block; text-decoration: none; color: inherit; }
 .card .tile { transition: transform .4s var(--ease), box-shadow .4s var(--ease); }
 .card:hover .tile { transform: translateY(-4px); box-shadow: 0 24px 40px -24px rgba(0,0,0,.35); }
