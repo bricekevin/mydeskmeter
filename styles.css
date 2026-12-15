@@ -442,3 +442,44 @@ legend span { font-weight: 400; color: var(--ink-2); }
   .crumbs { font-size: 13px; }
   .related { grid-template-columns: 1fr 1fr; gap: 10px 16px; font-size: 16px; }
 }
+
+/* ---------- touch targets: 44px tall below desktop ---------- */
+@media (max-width: 960px) {
+  /* Pills keep their painted size: a transparent border widens the tap area. */
+  .btn-sm, .chips a, .browse a, .crumbs li:first-child a, .tabs button, .swatches:not(.swatches-lg) button,
+  #meterTool .st-sports button, html .sm-pc, html .seg button, html .gd-pills a { border: 5px solid transparent; margin: -5px; background-clip: padding-box !important; min-height: 44px; }
+  .nav-in .btn { margin: -5px -5px -5px auto; }
+  .chips a { border-width: 4px; margin: -4px; }
+  .browse a { border-width: 3px; margin: -3px; }
+  .crumbs li:first-child a { border-width: 7px; margin: -7px; }
+  .tabs button { border-width: 2px; margin: -2px; border-radius: 14px; }
+  .swatches:not(.swatches-lg) button { width: 44px; height: 44px; border-width: 2px; margin: -2px; }
+  #meterTool .st-sports button { border-width: 7px; margin: -7px; }
+  html .sm-pc { border-width: 6px; margin: -6px; }
+  html .seg button { border-width: 3px; margin: -3px; }
+  html .gd-pills a { border-width: 2px; margin: -2px; }
+
+  .btn, .opts button, #meterTool button { min-height: 44px; }
+  .pick input { height: 100%; }
+  html input[type=range] { min-height: 44px; }
+  .brand { min-height: 44px; margin-block: -7px; }
+  .find-name { display: inline-flex; align-items: center; min-height: 44px; margin: -5px 0 9px; }
+
+  /* links inside running text: inline padding grows the target, not the line */
+  p:not(.browse) a:not(.btn), th a, td a, dd a, li a.link, ol li a, h3 a.link, .crumbs li + li a { padding-block: 15px; }
+
+  /* stacked link lists need real rows, so targets do not overlap */
+  .foot-col, .related, .find ul { row-gap: 0; }
+  .foot-col a, .related a, .find ul a { display: flex; align-items: center; min-height: 44px; }
+  .foot-col .foot-head { margin-bottom: 0; }
+  .foot-brand p ~ p { margin-top: 0; }
+  .foot-brand p ~ p a { display: inline-flex; align-items: center; min-height: 44px; padding-block: 0; }
+
+  /* dense link lists: every entry its own 44px cell */
+  html .pm-syms, html .tm-az { display: flex; flex-wrap: wrap; row-gap: 0; column-gap: 8px; }
+  html .pm-syms a, html .tm-az a { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; min-height: 44px; padding: 0; }
+  html .pm-pills li { display: flex; padding: 0; }
+  html .pm-pills a { display: flex; align-items: center; min-height: 44px; padding: 0 14px; }
+  html .tm-list { row-gap: 0; }
+  html .tm-list a { min-height: 44px; }
+}
