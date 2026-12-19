@@ -7,6 +7,7 @@
   "use strict";
   var root = document.getElementById("meterTool"), SM = window.SportsMeter;
   if (!root || !SM) return;
+  function dq(rel) { var h = (window.MDM_V || {})["products/sports/" + rel]; return h ? "?v=" + h : ""; }
   var ROOT = window.PAGE && window.PAGE.root != null ? window.PAGE.root : "../", MAX = 6;
   var SPORT_NAMES = { football: "Football", basketball: "Basketball", baseball: "Baseball", hockey: "Hockey", soccer: "Soccer" };
 
@@ -218,7 +219,7 @@
   /* ---------- start ---------- */
   var PICKS = [["nfl", "12"], ["nba", "13"], ["mlb", "19"], ["nhl", "21"], ["epl", "359"], ["ncaaf", "130"]];
   var PRI = { nfl: 1, nba: 1, mlb: 1, nhl: 1, mls: 2, wnba: 2, nwsl: 2, epl: 2, laliga: 3, bund: 3, seriea: 3, ligue1: 3, ligamx: 3, ncaaf: 4, ncaam: 5, ncaaw: 6 };
-  fetch(ROOT + "products/sports/data/teams.json").then(function (r) { return r.json(); }).then(function (d) {
+  fetch(ROOT + "products/sports/data/teams.json" + dq("data/teams.json")).then(function (r) { return r.json(); }).then(function (d) {
     var bySport = {};
     d.leagues.forEach(function (l) {
       LEAGUES[l[0]] = { label: l[1], dev: l[2], sport: l[3], espn: l[3] + "/" + l[4] };

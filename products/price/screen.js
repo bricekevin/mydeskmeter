@@ -8,6 +8,7 @@ var PM_FONTS={"FSSB12":{"first":32,"last":126,"g":[[0,0,0,7,0,1],[0,4,17,8,3,-16
    sources), falling back to a ticker poll, then to a recorded snapshot in data/. */
 (function () {
   "use strict";
+  function dq(rel) { var h = (window.MDM_V || {})["products/price/" + rel]; return h ? "?v=" + h : ""; }
   var BASE = (function () {
     var s = document.currentScript && document.currentScript.src;
     return s ? s.replace(/screen\.js(\?.*)?$/, "") : "products/price/";
@@ -264,7 +265,7 @@ var PM_FONTS={"FSSB12":{"first":32,"last":126,"g":[[0,0,0,7,0,1],[0,4,17,8,3,-16
   var REST = "https://api.binance.us/api/v3/", WS = "wss://stream.binance.us:9443/stream?streams=";
   var snapP = null;
   function snapshot() {
-    return snapP || (snapP = fetch(BASE + "data/snapshot.json").then(function (r) { if (!r.ok) throw r.status; return r.json(); }));
+    return snapP || (snapP = fetch(BASE + "data/snapshot.json" + dq("data/snapshot.json")).then(function (r) { if (!r.ok) throw r.status; return r.json(); }));
   }
   function rows(a) { return a.map(function (r) { return { t: r[0] > 1e11 ? Math.round(r[0] / 1000) : r[0], o: +r[1], h: +r[2], l: +r[3], c: +r[4], v: +r[5] }; }); }
   function withTimeout(p, ms) { return Promise.race([p, new Promise(function (_, rej) { setTimeout(function () { rej("timeout"); }, ms); })]); }

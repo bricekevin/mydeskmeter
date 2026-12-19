@@ -57,6 +57,7 @@
   var HDR_H = 30, PAD = 8, NAME_MAX_W = 128, LOGO_W = 56;
 
   /* ---------- data (fonts + logos) ---------- */
+  function dq(rel) { var h = (window.MDM_V || {})["products/social/" + rel]; return h ? "?v=" + h : ""; }
   var G = null, FONTS = {};
   function b64(s) { var bin = atob(s), u = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u; }
   function prepare() {
@@ -72,7 +73,7 @@
   var ready = new Promise(function (res, rej) {
     if (window.SM_GFX) { prepare(); return res(); }
     var s = document.createElement("script");
-    s.src = base + "data/gfx.js";
+    s.src = base + "data/gfx.js" + dq("data/gfx.js");
     s.onload = function () { if (window.SM_GFX) { prepare(); res(); } else rej(new Error("gfx")); };
     s.onerror = function () { rej(new Error("gfx")); };
     document.head.appendChild(s);

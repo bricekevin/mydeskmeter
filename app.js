@@ -112,7 +112,9 @@
     img.classList.remove("fade"); void img.offsetWidth; img.classList.add("fade");
     img.src = src;
   }
-  function shot(name) { return ROOT + "products/" + PAGE.slug + "/screens/" + name + ".webp"; }
+  function vq(rel) { var h = (window.MDM_V || {})[rel]; return h ? "?v=" + h : ""; }
+  function scr(slug, name) { var rel = "products/" + slug + "/screens/" + name + ".webp"; return ROOT + rel + vq(rel); }
+  function shot(name) { return scr(PAGE.slug, name); }
 
   /* ---------- codeMeter live screen: an HTML copy of the two-account firmware screen ---------- */
   var ROWS = [
@@ -341,7 +343,7 @@
       $$(".switch .tabs button").forEach(function (b, k) { b.setAttribute("aria-selected", k === i ? "true" : "false"); });
       var img = $(".device-photo", dev);
       if (img.getAttribute("src") !== finishImg(p.finish)) img.setAttribute("src", finishImg(p.finish));
-      setScreenImg($(".screen", dev), "products/" + p.slug + "/screens/" + p.screen + ".webp");
+      setScreenImg($(".screen", dev), scr(p.slug, p.screen));
       cap.innerHTML = '<div class="swap"><b style="color:' + p.accent + '">' + p.name + "</b> " + p.line + ".</div>";
       shotLink.setAttribute("href", p.slug + "/"); shotLink.setAttribute("aria-label", "See " + p.name);
       cta.setAttribute("href", p.slug + "/");
@@ -353,7 +355,7 @@
     tabKeys($(".switch .tabs"));
     showP(0);
     setInterval(function () { if (!heldP && !document.hidden) showP((cur + 1) % P.length); }, 4000);
-    P.forEach(function (p) { new Image().src = "products/" + p.slug + "/screens/" + p.screen + ".webp"; new Image().src = finishImg(p.finish); });
+    P.forEach(function (p) { new Image().src = scr(p.slug, p.screen); new Image().src = finishImg(p.finish); });
     preloadFinishes($("#homeFinishes"));
 
     // Colours: the same device in any stand colour; the screen steps through the meters.
@@ -366,7 +368,7 @@
         $(".device-photo", cDev).setAttribute("src", finishImg(f.k));
         $("#homeFinishName").textContent = f.n;
         ci = (ci + 1) % P.length;
-        setScreenImg($(".screen", cDev), "products/" + P[ci].slug + "/screens/" + P[ci].screen + ".webp");
+        setScreenImg($(".screen", cDev), scr(P[ci].slug, P[ci].screen));
       });
       if (k === 0) b.setAttribute("aria-pressed", "true");
       cWrap.appendChild(b);

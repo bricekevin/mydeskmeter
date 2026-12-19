@@ -9,6 +9,7 @@
   "use strict";
   var root = document.getElementById("meterTool");
   if (!root || !window.PriceMeter) return;
+  function dq(rel) { var h = (window.MDM_V || {})["products/price/" + rel]; return h ? "?v=" + h : ""; }
   var PM = window.PriceMeter, BASE = PM.base;
   var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -101,9 +102,9 @@
   cryptoReady = fetch("https://api.binance.us/api/v3/ticker/price", { cache: "no-store" })
     .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
     .then(function (d) { setPairs(d.map(function (x) { return String(x.symbol || "").toUpperCase(); }).filter(Boolean)); pairsLive = true; })
-    .catch(function () { return fetch(BASE + "data/crypto.json").then(function (r) { return r.json(); }).then(setPairs).catch(function () {}); });
+    .catch(function () { return fetch(BASE + "data/crypto.json" + dq("data/crypto.json")).then(function (r) { return r.json(); }).then(setPairs).catch(function () {}); });
   function loadStocks() {
-    return stocksReady || (stocksReady = fetch(BASE + "data/stocks.json").then(function (r) { return r.json(); }).then(function (rows) {
+    return stocksReady || (stocksReady = fetch(BASE + "data/stocks.json" + dq("data/stocks.json")).then(function (r) { return r.json(); }).then(function (rows) {
       stocks = rows.map(function (r) { return { s: r[0], n: r[1], etf: !!r[2], nl: r[1].toLowerCase() }; });
       POPULAR.forEach(function (p) { var e = stocks.find(function (x) { return x.s === p[0]; }); if (e) e.alias = p[1].toLowerCase(); });
       stockMap = new Map(stocks.map(function (x) { return [x.s, x]; }));
@@ -195,7 +196,7 @@
   /* ---------- result + screen ---------- */
   var feed = null, cur = null, visible = false, rec = null, recP = null;
   function loadRec() {
-    return recP || (recP = fetch(BASE + "data/recorded.json").then(function (r) { if (!r.ok) throw r.status; return r.json(); })
+    return recP || (recP = fetch(BASE + "data/recorded.json" + dq("data/recorded.json")).then(function (r) { if (!r.ok) throw r.status; return r.json(); })
       .then(function (d) { rec = d; }).catch(function () { recP = null; }));
   }
   // the device view, or (for page states) a note in its place with no screen drawn
